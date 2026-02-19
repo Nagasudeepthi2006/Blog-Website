@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog</title>
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #003366;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+nav {
+    background-color: #0055aa;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+}
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 20px;
+}
+nav a:nth-child(1) { color: #FF5733; }
+nav a:nth-child(2) { color: #33C1FF; }
+nav a:nth-child(3) { color: #33FF57; }
+nav a:nth-child(4) { color: #FF33D1; margin-right: 0; }
+section {
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1000px;
+}
+.hero {
+    background-color: #0077cc;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+.hero h1 { margin-bottom: 10px; }
+
+/* Articles */
+.articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Section */
+#contact {
+    background-color: #f9f9f9;
+    padding: 40px;
+    border-radius: 10px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+#contact h2 {
+    text-align: center;
+    color: #003366;
+}
+#contact h3 { color: #0055aa; margin-top: 20px; }
+#contact a { text-decoration: none; color: inherit; }
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+<h1>My Blog</h1>
+</header>
+
+<!-- Navigation -->
+<nav>
+<a href="#home">Home</a>
+<a href="#articles">Articles</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+<h1>Welcome to My Blog</h1>
+<p>Discover insights and knowledge about the most exciting fields in technology.</p>
+
+<h2 style="color:#fff; margin-top:40px;">Web Development</h2>
+<p style="color:#e0e0e0; max-width:800px; margin:auto;">
+Web development involves building and maintaining websites. It includes front-end development (HTML, CSS, JavaScript) and back-end development (servers, databases, and logic). Learning web development helps create interactive web applications using frameworks like React, Angular, and Node.js.
+</p>
+
+<h2 style="color:#fff; margin-top:30px;">Data Science</h2>
+<p style="color:#e0e0e0; max-width:800px; margin:auto;">
+Data Science focuses on analyzing and interpreting data to make informed decisions. It uses tools like Python, R, SQL, and Tableau for machine learning, visualization, and AI. Data scientists play a key role in business analytics and predictive modeling.
+</p>
+</section>
+
+<!-- Articles Section -->
+<section id="articles">
+<h2 style="text-align:center; color:#003366;">Latest Technologies</h2>
+<div class="articles">
+<div class="card">
+<img src="ai.jpg" alt="AI">
+<h3>The Rise of Artificial Intelligence</h3>
+<p>AI is revolutionizing industries with automation, predictive analytics, and smarter decision-making.</p>
+<a href="#">Read More</a>
+</div>
+<div class="card">
+<img src="cloud.jpg" alt="Cloud Computing">
+<h3>Cloud Computing in 2025</h3>
+<p>Cloud platforms like AWS, Azure, and Google Cloud are leading the digital revolution.</p>
+<a href="#">Read More</a>
+</div>
+<div class="card">
+<img src="cyber.jpg" alt="Cybersecurity">
+<h3>Cybersecurity Challenges</h3>
+<p>With growing cyber threats, organizations are adopting AI-powered defense systems.</p>
+<a href="#">Read More</a>
+</div>
+</div>
+</section>
+<!-- ✅ Gallery Section -->
+<section id="gallery">
+<h2 style="text-align:center; color:#003366;">Gallery</h2>
+<div class="gallery">
+<img src="ai.jpg" alt="AI">
+<img src="cloud.jpg" alt="Cloud Computing">
+<img src="cyber.jpg" alt="Cybersecurity">
+<img src="tech1.jpg" alt="Tech Image 1">
+<img src="tech2.jpg" alt="Tech Image 2">
+<img src="tech3.jpg" alt="Tech Image 3">
+</div>
+</section>
+
+<!-- Contact & Education Section -->
+<section id="contact">
+<h2>Contact & Education</h2>
+<p><b>Born in:</b> B. Kothakota, Andhra Pradesh</p>
+
+<h1>About Me</h1>
+<p>Hello! My name is N.Naga Sudeepthi, and I was born in B. Kothakota, Andhra Pradesh. I have always been passionate about technology and programming, which motivated me to pursue a career in Computer Science and Engineering.</p>
+
+<h2>Education</h2>
+<p>I completed my schooling at Raghavan English Medium High School with a GPA of 9.8, followed by Narayana Junior College, where I achieved a GPA of 9.62. Currently, I am pursuing my B.Tech in Computer Science & Engineering at MITS, maintaining a GPA of 8.4. My academic journey has helped me build a strong foundation in both theoretical concepts and practical skills.</p>
+
+<h2>Skills</h2>
+<p>I have hands-on experience in programming languages such as Java and Python, which I have applied in both academic projects and practical assignments. I am eager to further develop my technical expertise in software development.</p>
+
+<h2>Internship</h2>
+<p>I successfully completed an internship at SlashMark, where I gained valuable industry exposure and practical knowledge in software development. This experience helped me understand real-world applications of programming concepts and teamwork in a professional setting.</p>
+
+<h2>Hobbies</h2>
+<p>In my free time, I enjoy cooking, exploring new recipes, and experimenting with different cuisines. Cooking allows me to be creative and learn patience, which also reflects in my work ethic.</p>
+
+<h2>Goal</h2>
+<p>My ultimate goal is to become a successful Software Engineer, contributing to innovative projects and continuously learning to improve my skills. I am enthusiastic about solving challenging problems and making a positive impact in the tech industry.</p>
+</section>
+
+<footer>
+<p>© 2026 My Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
